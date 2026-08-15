@@ -28,9 +28,9 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="hero-art" aria-label="A hero facing the Retro Boss">
+        <div className="hero-art" aria-label="Retro Boss defending the dungeon from an invading hero">
           <div className="art-halo" />
-          <img src="/retroboss-icon.png" alt="A hero facing a giant purple monster" />
+          <img src="/og.png" alt="Retro Boss facing an invading hero inside the dungeon" />
           <span className="pixel-spark spark-one" />
           <span className="pixel-spark spark-two" />
           <span className="pixel-spark spark-three" />
