@@ -11,6 +11,7 @@ export default function Home() {
         <nav aria-label="Main navigation">
           <a href="#sobre">The game</a>
           <Link href="/privacidade">Privacy</Link>
+          <Link href="/terms/">Terms of Service</Link>
         </nav>
       </header>
 
@@ -104,6 +105,7 @@ export default function Home() {
         </div>
         <div className="footer-links">
           <Link href="/privacidade">Privacy</Link>
+          <Link href="/terms/">Terms of Service</Link>
           <a href="mailto:munhrasoft.play@gmail.com">Support</a>
         </div>
       </footer>

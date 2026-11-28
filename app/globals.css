@@ -199,3 +199,17 @@ main[lang="en"]:not(.policy-page) h2 {
   .policy-title dl { grid-template-columns: 1fr; }
   .policy-header nav a { display: block; }
 }
+
+.terms-document h1 { font-size: clamp(2rem, 5vw, 4.2rem); line-height: 1.15; }
+.terms-document h2 { margin-top: 44px; padding-top: 26px; border-top: 1px solid rgba(255,255,255,.15); scroll-margin-top: 24px; }
+.terms-document details { padding: 20px; border: 1px solid rgba(255,255,255,.2); margin-bottom: 36px; }
+.terms-document summary { cursor: pointer; }
+.terms-document a { overflow-wrap: anywhere; }
+@media print {
+  .terms-document, .terms-document p, .terms-document li { color: #111; }
+  body:has(.terms-document) { background: white; }
+  .terms-document { width: 100%; padding: 0; }
+  .terms-document a { color: #111 !important; }
+  .terms-document h2 { break-after: avoid; }
+  .policy-header:has(+ .terms-document), .terms-document details { display: none; }
+}
