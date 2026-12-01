@@ -26,6 +26,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
+  overflow-x: clip;
   color: var(--ink);
   background:
     radial-gradient(circle at 78% 28%, rgba(99, 27, 94, .28), transparent 34%),
@@ -199,6 +200,39 @@ main[lang="en"]:not(.policy-page) h2 {
   .policy-title dl { grid-template-columns: 1fr; }
   .policy-header nav a { display: block; }
 }
+
+.tutorial-section { width: min(1180px, calc(100% - 40px)); margin: 0 auto 130px; scroll-margin-top: 30px; }
+.tutorial-heading { max-width: 800px; margin-bottom: 48px; }
+.tutorial-heading h2 { font-size: clamp(1.8rem, 3.8vw, 3.2rem); }
+.tutorial-heading > p:last-child, .tutorial-video-copy > p:not(.eyebrow), .tutorial-guide-heading > p:last-child, .tutorial-step-copy p { color: var(--muted); font-size: 1rem; line-height: 1.8; }
+.tutorial-watch { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 7vw, 100px); align-items: center; padding: clamp(24px, 4vw, 56px); background: linear-gradient(135deg, rgba(67,31,74,.48), var(--stone)); border: 1px solid rgba(255,255,255,.13); border-left: 5px solid var(--cyan); }
+.tutorial-video-copy h3, .tutorial-guide-heading h3 { font-family: "Retro Title", var(--display-font); font-weight: 400; font-size: clamp(1.1rem, 2.4vw, 1.6rem); line-height: 1.6; text-wrap: balance; }
+.tutorial-video-copy .outline-button { margin-top: 18px; line-height: 1.5; }
+.tutorial-video-copy .tutorial-video-note { color: var(--gold); font-size: .9rem; }
+.tutorial-player { display: flex; justify-content: center; min-width: 0; }
+.tutorial-player video { display: block; width: min(100%, 300px); height: auto; max-height: 80vh; object-fit: contain; background: #0c1523; border: 1px solid rgba(233,185,73,.4); box-shadow: 10px 10px 0 rgba(214,72,49,.18); }
+.tutorial-guide-heading { margin: 80px 0 32px; scroll-margin-top: 30px; }
+.tutorial-guide-heading h3 { margin-bottom: 12px; }
+.tutorial-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin: 0; padding: 0; list-style: none; }
+.tutorial-grid li { background: rgba(255,255,255,.025); border: 1px solid rgba(255,255,255,.13); }
+.tutorial-screenshot { display: block; padding: 20px; background: rgba(0,0,0,.2); border-bottom: 1px solid rgba(255,255,255,.1); }
+.tutorial-screenshot img { display: block; width: 100%; height: 400px; object-fit: contain; }
+.tutorial-screenshot:hover, .tutorial-screenshot:focus-visible { background: rgba(103,212,209,.08); outline: 2px solid var(--cyan); outline-offset: -2px; }
+.tutorial-step-copy { padding: 24px; }
+.tutorial-step-copy h4 { margin: 0 0 12px; color: var(--gold); font-size: 1.2rem; line-height: 1.4; }
+.tutorial-step-copy p { margin: 0; }
+@media (max-width: 900px) { .tutorial-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .site-header nav { gap: 18px; } }
+@media (max-width: 600px) {
+  .tutorial-section { width: calc(100% - 28px); margin-bottom: 80px; }
+  .tutorial-watch { grid-template-columns: 1fr; gap: 32px; }
+  .tutorial-player video { max-height: none; width: min(100%, 280px); }
+  .tutorial-grid { grid-template-columns: 1fr; }
+  .tutorial-screenshot img { height: 440px; }
+  .tutorial-video-copy .outline-button { font-size: .95rem; }
+  .site-header nav { gap: 12px; font-size: .65rem; }
+  footer > div { flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 .terms-document h1 { font-size: clamp(2rem, 5vw, 4.2rem); line-height: 1.15; }
 .terms-document h2 { margin-top: 44px; padding-top: 26px; border-top: 1px solid rgba(255,255,255,.15); scroll-margin-top: 24px; }
