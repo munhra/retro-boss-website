@@ -25,7 +25,16 @@ export default function Home() {
             defenses and stop wave after wave of invading heroes.
           </p>
           <div className="hero-actions">
-            <span className="status-pill">Coming soon to Google Play</span>
+            <div className="store-badges">
+              <a className="store-badge" href="https://play.google.com/store/apps/details?id=com.munhrasoftgames.retroboss">
+                <span className="store-play-icon" aria-hidden="true" />
+                <span><small>Get it on</small><strong>Google Play</strong></span>
+              </a>
+              <div className="store-badge store-badge-upcoming">
+                <span className="store-app-icon" aria-hidden="true">A</span>
+                <span><small>Coming soon to the</small><strong>App Store</strong></span>
+              </div>
+            </div>
             <a className="text-link" href="#sobre">Discover the game ↓</a>
           </div>
         </div>
